@@ -25,8 +25,8 @@
 .reading__text .article-source{font:400 .87rem/1.58 var(--sans);color:var(--ink-2)}
 .article-signature{font-size:1.7rem;color:var(--aubergine)}
 .reading__end{display:grid;gap:1.6rem;border-top:1px solid var(--rule);margin-top:3.5rem;padding-top:1.5rem}
-.reading__end>a:first-child{display:grid;gap:.35rem;width:fit-content;text-decoration:none}
-.reading__end>a:first-child:hover span{text-decoration:underline}
+.reading__end>a:not(.article-back){display:grid;gap:.35rem;width:fit-content;text-decoration:none}
+.reading__end>a:not(.article-back):hover span{text-decoration:underline}
 .reading__end small{font:400 .88rem/1.5 var(--sans);color:var(--ink-2)}
 .reading__end span{font-size:1.55rem;line-height:1.15}
 @media(max-width:760px){

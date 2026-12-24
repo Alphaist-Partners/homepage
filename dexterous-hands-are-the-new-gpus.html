@@ -186,6 +186,7 @@
 <p><strong>Three roles for GPT-6 Astra in dexterous manipulation</strong></p>
 <figure>
   <img src="assets/dexterous-hands-are-the-new-gpus/11-astra-roles.png" alt="Three roles for GPT-6 Astra in dexterous manipulation" width="2240" height="1328" loading="lazy">
+  <figcaption>Three roles for GPT-6 Astra in dexterous manipulation</figcaption>
 </figure>
 <div class="reading__table"><table><thead><tr><th>Level</th><th>Role</th><th>What the model can do</th></tr></thead><tbody><tr><td>1</td><td>Robot operator</td><td>Generate actions directly or call the robot’s low-level software development kit (SDK) to coordinate two arms and move the camera to seek a better view, without a task-specific policy.</td></tr><tr><td>2</td><td>Robot supervisor</td><td>Monitor execution in real time, recognize and correct physical errors, and combine existing control policies as the task unfolds.</td></tr><tr><td>3</td><td>Robotics researcher</td><td>Reconstruct a scene in simulation, infer physical parameters, write reward functions, train RL policies and investigate failures.</td></tr></tbody></table></div>
 <p>The first two roles made for compelling demonstrations. Given access to a robot’s control SDK, Astra could coordinate both arms, change its viewpoint to find an object and recover when something went wrong. Give it a library of skills and it could watch the work like an experienced supervisor, changing the sequence and correcting mistakes as it went.</p>
@@ -205,6 +206,7 @@
 <p><strong>Five ways a robot may have to generalize</strong></p>
 <figure>
   <img src="assets/dexterous-hands-are-the-new-gpus/13-zero-shot-generalization.png" alt="Five ways a robot may have to generalize" width="2240" height="1834" loading="lazy">
+  <figcaption>Five ways a robot may have to generalize</figcaption>
 </figure>
 <div class="reading__table"><table><thead><tr><th>What’s new</th><th>Example</th><th>What it takes</th></tr></thead><tbody><tr><td>Environment</td><td>A different room, lighting setup or tabletop background</td><td>Visual and spatial generalization</td></tr><tr><td>Combination of tasks</td><td>Use what it learned wiping a knife to wipe a spoon, or rearrange the steps in a routine</td><td>Skill reuse and composition</td></tr><tr><td>Object</td><td>A bottle or tool the robot has never seen</td><td>Adaptation to unfamiliar geometry and contact points</td></tr><tr><td>Contact skill</td><td>Encounter a child-resistant cap that has to be pushed down before it will turn</td><td>Exploring unfamiliar contacts and learning from physical interaction</td></tr><tr><td>Robot embodiment</td><td>Switch to a hand with entirely different kinematics and transmission mechanisms</td><td>Transferring control to new hardware and adapting to its dynamics</td></tr></tbody></table></div>
 <p><strong>A bottle you’ve never seen, a procedure you’ve never followed and a kind of contact you’ve never made are three very different tests.</strong></p>
