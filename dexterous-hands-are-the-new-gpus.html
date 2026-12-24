@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Dexterous Hands Are the New GPUs — Alphaist</title>
-<meta name="description" content="Year-end essay by Yang, published December 24, 2026.">
+<meta name="description" content="Technology by Yang, published December 24, 2026.">
 <meta name="theme-color" content="#15121f">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Alphaist">
 <meta property="og:title" content="Dexterous Hands Are the New GPUs — Alphaist">
-<meta property="og:description" content="Year-end essay by Yang, published December 24, 2026.">
+<meta property="og:description" content="Technology by Yang, published December 24, 2026.">
 <meta property="og:url" content="https://alphaist-partners.github.io/homepage/dexterous-hands-are-the-new-gpus.html">
 <meta property="og:image" content="https://alphaist-partners.github.io/homepage/assets/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -28,17 +28,13 @@
 <script src="main.js" defer></script>
 <link rel="stylesheet" href="reading.css">
 <style>
-  /* Article-only figure, video, table, and rule styles. Not a site-wide CSS change. */
+  /* Article-only figure, video, and rule styles. Not a site-wide CSS change. */
   .reading__text figure{margin:1.6em 0 2.1em}
   .reading__text figure img,.reading__text figure video{display:block;width:100%;height:auto;max-height:70vh;object-fit:contain;object-position:center left;background:var(--paper-2)}
   .reading__text figure video{background:var(--night)}
   .reading__text figcaption{margin-top:.7rem;font:400 .87rem/1.45 var(--sans);color:var(--ink-2)}
   .reading__text figcaption a{color:inherit}
   .reading__text hr{border:0;border-top:1px solid var(--rule);margin:2.1em 0}
-  .reading__table{overflow-x:auto;margin:0 0 1.05em}
-  .reading__text table{width:100%;border-collapse:collapse;font:400 .92rem/1.45 var(--sans);color:var(--ink)}
-  .reading__text th,.reading__text td{border-bottom:1px solid var(--rule);padding:.55rem .7rem;text-align:left;vertical-align:top}
-  .reading__text th{color:var(--aubergine);font-weight:500}
   .reading__text del{text-decoration:thickness 1px}
 </style>
 </head>
@@ -59,7 +55,7 @@
 <main id="main">
 <article class="reading wrap">
  <header class="reading__head"><a class="article-back" href="philosophy.html#founding-letter">← Philosophy</a>
- <p class="reading__kind">Year-end essay</p>
+ <p class="reading__kind">Technology</p>
  <h1 class="work-title">Dexterous Hands Are the New GPUs</h1>
  <p class="reading__byline">By Yang<span>·</span><time datetime="2026-12-24">December 24, 2026</time></p></header>
  <div class="reading__layout"><aside class="reading__rail"><nav aria-label="Article contents"><p>In this article</p><ul><li><a href="#section-1">1. The rush for first-person video, and what the camera misses</a></li><li><a href="#section-2">2. The race for high-quality action data</a></li><li><a href="#section-3">3. Astra arrives, and “zero-shot” gets a closer look</a></li><li><a href="#section-4">4. How robot-use agents are reshaping the robotics value chain</a></li><li><a href="#section-5">5. Three hurdles for 2027</a></li></ul></nav><details><summary>In this article</summary><ul><li><a href="#section-1">1. The rush for first-person video, and what the camera misses</a></li><li><a href="#section-2">2. The race for high-quality action data</a></li><li><a href="#section-3">3. Astra arrives, and “zero-shot” gets a closer look</a></li><li><a href="#section-4">4. How robot-use agents are reshaping the robotics value chain</a></li><li><a href="#section-5">5. Three hurdles for 2027</a></li></ul></details></aside>
@@ -132,7 +128,6 @@
 <p>Researchers wanted the freedom of a bare hand and a signal that wouldn’t disappear when a finger slipped out of view. In 2026, many pinned their hopes on wristbands that measure muscle activity using surface electromyography (sEMG). Interest soon extended to force myography (FMG) and ultrasound.</p>
 <p><a href="https://www.cyzone.cn/article/834173.html">OriginFlow</a>, an early advocate for a return to sEMG, raised more than RMB 500 million (roughly $70 million) in five months. <a href="https://synapxdynamics.ai/en/news/10">SynapX</a> followed, raising nearly RMB 1 billion (roughly $140 million) in three months.</p>
 <p><strong>Three ways to read hand activity from the forearm</strong></p>
-<div class="reading__table"><table><thead><tr><th>Method</th><th>Surface electromyography (sEMG)</th><th>Force myography (FMG)</th><th>B-mode wrist ultrasound</th></tr></thead><tbody><tr><td>What it measures</td><td>Electrical activity in muscles</td><td>Pressure between the forearm and the band</td><td>Movement and deformation of tendons and muscles</td></tr><tr><td>How it works</td><td>Skin electrodes pick up voltage differences as muscle fibers activate.</td><td>Contracting muscles change the shape of the forearm. Sensors inside the band record local pressure changes.</td><td>A probe emits sound pulses. Echo travel time gives depth, and echo strength determines image brightness.</td></tr><tr><td>Signal</td><td>Multichannel voltage waveforms</td><td>A pressure map that changes over time</td><td>A sequence of 2D grayscale cross sections</td></tr><tr><td>What it can decode</td><td>Small gestures such as a thumb tap or a two-finger pinch</td><td>Grasp type and changes in grip force</td><td>Continuous motion across 22 degrees of freedom of the fingers and palm</td></tr><tr><td>What affects the reading</td><td>Sweat alters skin conductivity. Electrodes can shift over different muscles.</td><td>Tightness changes baseline pressure. Band position affects the pressure distribution.</td><td>Probe movement changes the imaging plane. Poor skin contact weakens echoes.</td></tr></tbody></table></div>
 <p>You can tighten your grip on a glass without visibly changing the position of your fingers. None of these bands directly measures the force between your fingertips and the glass.</p>
 <figure>
   <img src="assets/dexterous-hands-are-the-new-gpus/06-forearm-sensing.png" alt="Three ways to read hand activity from the forearm" width="2240" height="2390" loading="lazy">
@@ -188,7 +183,6 @@
   <img src="assets/dexterous-hands-are-the-new-gpus/11-astra-roles.png" alt="Three roles for GPT-6 Astra in dexterous manipulation" width="2240" height="1328" loading="lazy">
   <figcaption>Three roles for GPT-6 Astra in dexterous manipulation</figcaption>
 </figure>
-<div class="reading__table"><table><thead><tr><th>Level</th><th>Role</th><th>What the model can do</th></tr></thead><tbody><tr><td>1</td><td>Robot operator</td><td>Generate actions directly or call the robot’s low-level software development kit (SDK) to coordinate two arms and move the camera to seek a better view, without a task-specific policy.</td></tr><tr><td>2</td><td>Robot supervisor</td><td>Monitor execution in real time, recognize and correct physical errors, and combine existing control policies as the task unfolds.</td></tr><tr><td>3</td><td>Robotics researcher</td><td>Reconstruct a scene in simulation, infer physical parameters, write reward functions, train RL policies and investigate failures.</td></tr></tbody></table></div>
 <p>The first two roles made for compelling demonstrations. Given access to a robot’s control SDK, Astra could coordinate both arms, change its viewpoint to find an object and recover when something went wrong. Give it a library of skills and it could watch the work like an experienced supervisor, changing the sequence and correcting mistakes as it went.</p>
 <p>It was the third role, <strong>robotics researcher</strong>, that really unsettled the industry.</p>
 <p>In October, researchers at Columbia University and World Labs tried handing the whole process of developing a robot policy to an agent. In their <a href="https://agentic-real2sim2real.github.io/">Agentic Real2Sim2Real</a> framework, a person provided a single real-world demonstration per task.</p>
@@ -208,7 +202,6 @@
   <img src="assets/dexterous-hands-are-the-new-gpus/13-zero-shot-generalization.png" alt="Five ways a robot may have to generalize" width="2240" height="1834" loading="lazy">
   <figcaption>Five ways a robot may have to generalize</figcaption>
 </figure>
-<div class="reading__table"><table><thead><tr><th>What’s new</th><th>Example</th><th>What it takes</th></tr></thead><tbody><tr><td>Environment</td><td>A different room, lighting setup or tabletop background</td><td>Visual and spatial generalization</td></tr><tr><td>Combination of tasks</td><td>Use what it learned wiping a knife to wipe a spoon, or rearrange the steps in a routine</td><td>Skill reuse and composition</td></tr><tr><td>Object</td><td>A bottle or tool the robot has never seen</td><td>Adaptation to unfamiliar geometry and contact points</td></tr><tr><td>Contact skill</td><td>Encounter a child-resistant cap that has to be pushed down before it will turn</td><td>Exploring unfamiliar contacts and learning from physical interaction</td></tr><tr><td>Robot embodiment</td><td>Switch to a hand with entirely different kinematics and transmission mechanisms</td><td>Transferring control to new hardware and adapting to its dynamics</td></tr></tbody></table></div>
 <p><strong>A bottle you’ve never seen, a procedure you’ve never followed and a kind of contact you’ve never made are three very different tests.</strong></p>
 <p>A system can be extraordinarily good at the first two and still depend heavily on physical skills it already has. As general-purpose models got better at recognizing scenes and recombining familiar skills this year, the remaining difficulties came into sharper focus. Can the hand adapt its grip to a new object? Can it discover a new way to make contact? Can it do either of those things on a hand with different dynamics?</p>
 <h3>The case for a System 2–System 0 architecture</h3>
