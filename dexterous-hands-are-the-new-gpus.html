@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dexterous Hands Are the New GPUs — Alphaist</title>
+<meta name="description" content="Year-end essay by Yang, published December 24, 2026.">
+<meta name="theme-color" content="#15121f">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="canonical" href="https://alphaist-partners.github.io/homepage/dexterous-hands-are-the-new-gpus.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Alphaist">
+<meta property="og:title" content="Dexterous Hands Are the New GPUs — Alphaist">
+<meta property="og:description" content="Year-end essay by Yang, published December 24, 2026.">
+<meta property="og:url" content="https://alphaist-partners.github.io/homepage/dexterous-hands-are-the-new-gpus.html">
+<meta property="og:image" content="https://alphaist-partners.github.io/homepage/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Alphaist_VC">
+<style>
+  @view-transition { navigation: auto; }
+  @media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
+</style>
+<link rel="stylesheet" href="styles.css?v=20261120">
+<link rel="stylesheet" href="chapters.css">
+<script src="main.js" defer></script>
+<link rel="stylesheet" href="reading.css">
+<style>
+  /* Article-only figure, video, table, and rule styles. Not a site-wide CSS change. */
+  .reading__text figure{margin:1.6em 0 2.1em}
+  .reading__text figure img,.reading__text figure video{display:block;width:100%;height:auto;max-height:70vh;object-fit:contain;object-position:center left;background:var(--paper-2)}
+  .reading__text figure video{background:var(--night)}
+  .reading__text figcaption{margin-top:.7rem;font:400 .87rem/1.45 var(--sans);color:var(--ink-2)}
+  .reading__text figcaption a{color:inherit}
+  .reading__text hr{border:0;border-top:1px solid var(--rule);margin:2.1em 0}
+  .reading__table{overflow-x:auto;margin:0 0 1.05em}
+  .reading__text table{width:100%;border-collapse:collapse;font:400 .92rem/1.45 var(--sans);color:var(--ink)}
+  .reading__text th,.reading__text td{border-bottom:1px solid var(--rule);padding:.55rem .7rem;text-align:left;vertical-align:top}
+  .reading__text th{color:var(--aubergine);font-weight:500}
+  .reading__text del{text-decoration:thickness 1px}
+</style>
+</head>
+<body class="inner-page article-page">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wordmark" viewBox="0 0 3729 874"><g transform="translate(0.000000,874.000000) scale(0.100000,-0.100000)" fill="currentColor" stroke="none"><path d="M2640 7244 c-1218 -817 -2235 -1502 -2260 -1522 -313 -254 -447 -674 -339 -1064 84 -303 322 -563 617 -674 175 -65 183 -66 769 -71 l531 -5 67 209 c37 114 100 312 141 439 41 128 74 237 74 243 0 8 -134 11 -485 11 -538 0 -522 -2 -587 67 -77 81 -76 227 3 300 29 26 2063 1392 2067 1388 3 -2 -558 -1763 -1784 -5603 -167 -524 -304 -955 -304 -958 0 -11 4404 2948 4482 3011 218 179 358 481 358 775 0 419 -269 808 -656 949 -180 65 -186 66 -762 66 l-524 0 -139 -435 c-76 -239 -139 -441 -139 -447 0 -10 106 -13 495 -13 474 0 498 -1 534 -20 80 -40 130 -137 117 -222 -17 -103 32 -66 -1101 -827 -576 -386 -1048 -701 -1049 -699 -2 2 469 1481 1046 3288 576 1806 1047 3288 1046 3292 -2 5 -1000 -660 -2218 -1478z M9127 7558 c-19 -57 -440 -1296 -936 -2754 -495 -1458 -901 -2656 -901 -2662 0 -9 143 -12 601 -10 l601 3 187 580 187 580 1156 3 1157 2 192 -585 193 -585 604 0 c570 0 603 1 598 18 -3 9 -426 1252 -939 2762 l-933 2745 -866 3 -866 2 -35 -102z m1328 -2038 c230 -707 420 -1291 422 -1297 4 -10 -170 -13 -851 -13 -471 0 -856 3 -856 7 0 10 841 2595 848 2607 8 15 8 15 437 -1304z M13270 4895 l0 -2765 540 0 540 0 0 2765 0 2765 -540 0 -540 0 0 -2765z M20000 4895 l0 -2765 543 2 542 3 6 1205 c6 1299 3 1234 57 1390 82 235 250 391 492 457 105 29 408 26 515 -5 276 -80 421 -276 464 -627 7 -61 11 -468 11 -1258 l0 -1167 543 2 542 3 0 1310 c0 1215 -1 1320 -18 1445 -106 776 -553 1189 -1329 1226 -512 24 -941 -149 -1220 -492 l-53 -66 -5 1049 -5 1048 -542 3 -543 2 0 -2765z M29500 7629 c-410 -55 -635 -457 -460 -824 183 -383 810 -426 1054 -73 84 124 118 317 82 471 -68 289 -354 470 -676 426z M35200 6470 l0 -460 -275 0 -275 0 0 -435 0 -435 274 0 275 0 4 -1022 c4 -1098 4 -1085 57 -1292 92 -354 296 -577 627 -685 297 -97 723 -103 1237 -17 l131 22 3 433 2 433 -27 -7 c-167 -42 -455 -58 -574 -31 -185 41 -284 132 -345 316 -17 51 -19 115 -22 953 l-3 897 501 0 500 0 -2 433 -3 432 -497 3 -498 2 0 460 0 460 -545 0 -545 0 0 -460z M17340 6109 c-267 -27 -521 -116 -720 -252 -75 -52 -243 -211 -293 -277 l-27 -35 0 233 0 232 -530 0 -530 0 0 -2730 0 -2730 540 0 540 0 0 1005 0 1004 108 -108 c270 -270 593 -401 1037 -418 1079 -41 1759 657 1824 1872 37 679 -134 1284 -473 1677 -335 389 -886 586 -1476 527z m-19 -909 c466 -44 712 -291 791 -791 20 -128 17 -577 -4 -699 -65 -367 -194 -559 -463 -685 -286 -135 -684 -118 -931 40 -202 129 -330 347 -381 643 -23 137 -23 597 0 734 77 451 340 718 750 757 120 12 122 12 238 1z M26081 6110 c-983 -77 -1495 -492 -1556 -1257 l-6 -83 551 0 c432 0 551 3 554 13 2 6 11 53 20 102 59 312 294 446 760 432 502 -15 696 -225 696 -753 l0 -72 -557 -5 c-572 -5 -662 -10 -934 -52 -592 -91 -924 -281 -1108 -635 -165 -317 -167 -832 -3 -1155 208 -412 712 -635 1382 -612 508 18 879 164 1144 449 l76 81 0 -216 0 -217 545 0 546 0 -4 1278 c-4 1380 -2 1342 -58 1601 -140 645 -575 994 -1355 1086 -158 19 -539 27 -693 15z m1015 -2427 c-17 -322 -104 -521 -284 -653 -182 -134 -388 -188 -682 -177 -382 13 -574 139 -609 400 -38 280 99 448 418 513 182 37 256 41 725 43 l439 1 -7 -127z M32370 6114 c-518 -46 -871 -182 -1115 -430 -185 -188 -271 -408 -282 -719 -23 -657 356 -1011 1317 -1229 585 -133 738 -205 823 -384 46 -97 47 -246 3 -337 -86 -175 -253 -249 -561 -248 -416 1 -627 181 -654 558 l-6 90 -532 3 -533 2 0 -69 c0 -219 70 -503 167 -674 258 -460 805 -682 1631 -664 1070 23 1652 470 1652 1268 0 263 -56 448 -191 630 -200 270 -519 428 -1244 615 -468 121 -606 176 -715 284 -83 84 -105 135 -104 245 1 220 152 337 454 351 371 18 571 -133 612 -461 l11 -95 515 0 515 0 -6 123 c-34 708 -585 1122 -1517 1141 -107 2 -215 2 -240 0z M29045 5998 c-3 -7 -4 -879 -3 -1938 l3 -1925 543 -3 542 -2 0 1940 0 1940 -540 0 c-423 0 -542 -3 -545 -12z"/></g></symbol><symbol id="mark" viewBox="0 0 600 874"><g transform="translate(0.000000,874.000000) scale(0.100000,-0.100000)" fill="currentColor" stroke="none"><path d="M2665 7262 c-1211 -813 -2223 -1493 -2250 -1514 -176 -129 -318 -339 -377 -558 -33 -121 -33 -395 0 -514 91 -328 340 -595 656 -702 149 -51 190 -54 750 -54 l521 0 138 433 c75 238 137 438 137 445 0 9 -106 12 -474 12 -327 0 -484 4 -507 11 -144 49 -195 231 -96 342 34 39 2070 1411 2075 1398 2 -6 -565 -1786 -2025 -6361 -31 -96 -58 -181 -61 -189 -3 -8 185 114 419 270 233 157 1238 832 2234 1500 1542 1035 1821 1225 1887 1290 310 307 387 777 193 1174 -117 240 -327 422 -586 511 -145 49 -214 54 -751 54 l-496 0 -21 -62 c-54 -167 -261 -819 -261 -823 0 -2 224 -6 498 -7 l499 -3 48 -30 c104 -64 135 -197 69 -300 -26 -41 -138 -119 -1069 -744 -572 -384 -1041 -695 -1043 -691 -2 5 1253 3946 1988 6245 60 187 108 340 107 341 -1 1 -992 -662 -2202 -1474z"/></g></symbol></svg>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" data-nav>
+  <div class="nav__inner wrap">
+    <a class="nav__brand" href="index.html" aria-label="Alphaist home"><svg class="wordmark" viewBox="0 0 3729 874" aria-hidden="true"><use href="#wordmark"/></svg></a>
+    <button class="nav__menu" type="button" aria-expanded="false" aria-controls="primary-links" hidden>
+      <span class="nav__menu-label">Menu</span><span class="nav__menu-icon" aria-hidden="true"></span>
+    </button>
+    <nav aria-label="Primary" id="primary-links"><ul class="nav__links"><li class="nav__home"><a href="index.html">Home</a></li><li><a href="founders.html">Founders</a></li><li><a href="philosophy.html" aria-current="location">Philosophy</a></li><li><a href="stories.html">Stories</a></li><li><a href="team.html">Team</a></li></ul></nav>
+    <a class="nav__cta" href="#contact">Contact <span aria-hidden="true">↓</span></a>
+  </div>
+</header>
+<main id="main">
+<article class="reading wrap">
+ <header class="reading__head"><a class="article-back" href="philosophy.html#founding-letter">← Philosophy</a>
+ <p class="reading__kind">Year-end essay</p>
+ <h1 class="work-title">Dexterous Hands Are the New GPUs</h1>
+ <p class="reading__byline">By Yang<span>·</span><time datetime="2026-12-24">December 24, 2026</time></p></header>
+ <div class="reading__layout"><aside class="reading__rail"><nav aria-label="Article contents"><p>In this article</p><ul><li><a href="#section-1">1. The rush for first-person video, and what the camera misses</a></li><li><a href="#section-2">2. The race for high-quality action data</a></li><li><a href="#section-3">3. Astra arrives, and “zero-shot” gets a closer look</a></li><li><a href="#section-4">4. How robot-use agents are reshaping the robotics value chain</a></li><li><a href="#section-5">5. Three hurdles for 2027</a></li></ul></nav><details><summary>In this article</summary><ul><li><a href="#section-1">1. The rush for first-person video, and what the camera misses</a></li><li><a href="#section-2">2. The race for high-quality action data</a></li><li><a href="#section-3">3. Astra arrives, and “zero-shot” gets a closer look</a></li><li><a href="#section-4">4. How robot-use agents are reshaping the robotics value chain</a></li><li><a href="#section-5">5. Three hurdles for 2027</a></li></ul></details></aside>
+ <div class="reading__text">
+<p>A year ago, the question was whether you could get a good robotic hand for your lab. By spring, it was how many you could get, how long they’d run and whether the thousandth would behave like the first.</p>
+<p>In 2025, humanoid motion control improved almost by the week. Much of that progress came down to two things. Unitree’s <a href="https://www.unitree.com/g1/">G1</a> was affordable, reliable and available in volume. <a href="https://beyondmimic.github.io/">BeyondMimic</a> gave researchers an open-source framework for training humanoids to reproduce whole-body movements.</p>
+<p>What we were seeing in research labs and across the industry convinced us that achieving artificial general intelligence (AGI) would require machines to interact with the physical world. For robots, that meant mastering dexterous manipulation with hands that have many degrees of freedom.</p>
+<p>Dexterous manipulation was still waiting for a Unitree G1 of its own.</p>
+<p>So in late 2025, we invested heavily in <a href="https://www.wuji.tech/en/hand">WUJI</a><a href="https://www.wuji.tech/en/hand"> </a><a href="https://www.wuji.tech/en/hand">Tech</a> (WUJI) across two consecutive funding rounds. Over the past year, we’ve backed another four or five teams, each tackling a specific bottleneck in dexterous manipulation. We wanted to help the field move faster. Working alongside these researchers and founders, we saw firsthand how dexterous manipulation came into its own in 2026.</p>
+<hr>
+<p>As the year draws to a close, one term keeps coming up in conversations about embodied AI. It’s the <strong>robot-use agent</strong>, or <strong>RUA</strong>.</p>
+<p><a href="https://arxiv.org/abs/2610.02459">OpenRUA</a> and <a href="https://jingliangli.com/DaP/">DaP</a> gave us a glimpse of what that could mean. Then OpenAI’s <a href="https://openai.com/index/meet-skydive/">Skydive</a> sent shock waves through the robotics community. Give a general-purpose model the right interfaces and it can operate a robot much as it operates a computer, carrying out complex tasks over many steps.</p>
+<p>There’s a curious twist to this story. Robotics began with modular systems. As the field took Richard Sutton’s <a href="https://www.cs.utexas.edu/~eunsol/courses/data/bitter_lesson.pdf">“The Bitter Lesson”</a> to heart, it raced toward end-to-end learning. Now we’re separating high-level planning from low-level execution all over again. It feels a little like a renaissance.</p>
+<p>Here’s where we stand at the end of the year.</p>
+<ul><li><a href="https://openai.com/index/gpt-6-astra/"><strong>GPT-6 Astra</strong></a><strong> marked a turning point.</strong> We see robot-use agents taking shape around a general-purpose reasoning system, <strong>System 2</strong>, and a fast, reflexive controller for physical interaction, <strong>System 0</strong>.</li><li><strong>Standardized dexterous hands are becoming the new GPUs.</strong> They’re the hardware on which the field increasingly depends to collect data, evaluate models and, eventually, deploy robots at scale.</li><li><strong>Frontier models—led by GPT—are giving embodied AI its “GPT moment.”</strong> As investors, we see the greatest potential for outsized returns in System 0 models that generalize, industrial-grade tactile sensing and hardware built for deployment.</li></ul>
+<p>How did we get here? It helps to go back to January, when much of the field was preoccupied with video.</p>
+<h2 id="section-1">1. The rush for first-person video, and what the camera misses</h2>
+<h3>The hardware arrived. Where would the data come from?</h3>
+<p>By early 2026, WUJI and <a href="https://www.sharpa.com/pages/wave">Sharpa</a> were shipping hands with many degrees of freedom in steady numbers. For researchers, getting hold of the hardware was no longer the main obstacle. But a question had been with us since the days of <a href="https://tonyzhaozh.github.io/aloha/">ALOHA</a>.</p>
+<p>With two arms and a pair of two-finger grippers, researchers had shown that imitation learning could work. The trouble was that collecting demonstrations still tied up one human operator for every robot. The data came in at a trickle compared with the volumes fueling the rapid rise of vision-language models (VLMs). The internet was already awash in video. Could robots learn from it directly?</p>
+<h3>From vision-language-action models to world-action models</h3>
+<p>First-person, or egocentric, video of people going about their day was cheap and plentiful. If models could pick up how hands move and how objects behave just by watching, perhaps the scaling laws we’d seen elsewhere in AI would hold for embodied AI too.</p>
+<p>The first wave of excitement came from vision-language-action models (VLAs). Work on <a href="https://arxiv.org/abs/2507.12440">EgoVLA</a> and the <a href="https://arxiv.org/abs/2505.11709">EgoDex</a> dataset helped set the stage. Then, early this year, NVIDIA’s <a href="https://research.nvidia.com/labs/gear/egoscale/">EgoScale</a> gave the field one of its first clear scaling curves for dexterous manipulation.</p>
+<p>The EgoScale team pretrained a VLA on <strong>20,854 hours of egocentric human video labeled with actions</strong>. Plot validation loss against the logarithm of the amount of human data, and you get an almost perfectly straight line (R² = 0.9983).</p>
+<p>To align human and robot actions, the team used about four hours of real robot data alongside human demonstrations in an intermediate training stage. After further training on individual tasks, a robot with 22 degrees of freedom (DoF) in each hand could roll up a T-shirt, sort playing cards, unscrew a bottle cap and even transfer liquid with a syringe.</p>
+<figure>
+  <img src="assets/dexterous-hands-are-the-new-gpus/01-egoscale.png" alt="EgoScale’s scaling curves across more than 20,000 hours of first-person data. Source: NVIDIA, EgoScale." width="2240" height="2124" loading="lazy">
+  <figcaption>EgoScale’s scaling curves across more than 20,000 hours of first-person data. Source: <a href="https://arxiv.org/html/2602.16710v1"><em>NVIDIA, EgoScale</em></a>.</figcaption>
+</figure>
+<p>As VLAs took off, a weakness in their design became apparent. Most early VLAs built on models pretrained on still images and text. That gave them little practice following the effects of gravity over time, tracking an object as it disappeared behind a hand or anticipating how it would move on contact.</p>
+<p>Rapid advances in video generation gave <strong>world-action models (WAMs)</strong> their opening. <a href="https://arxiv.org/abs/2602.15922">DreamZero</a>, <a href="https://arxiv.org/abs/2601.16163">Cosmos Policy</a> and <a href="https://arxiv.org/abs/2601.21998">LingBot-VA</a> explored ways to teach a policy something about physical cause and effect by having it predict what the camera would see next.</p>
+<figure>
+  <img src="assets/dexterous-hands-are-the-new-gpus/02-dreamzero.png" alt="DreamZero trains a world-action model with joint video-action flow matching. Source: NVIDIA, DreamZero." width="3768" height="1294" loading="lazy">
+  <figcaption>DreamZero trains a world-action model with joint video-action flow matching. Source: <a href="https://arxiv.org/abs/2602.15922"><em>NVIDIA, DreamZero</em></a>.</figcaption>
+</figure>
+<p>Getting a useful training signal out of raw, often messy footage became a substantial engineering effort in its own right. <a href="https://arxiv.org/abs/2609.04958">MINT</a>, for example, jointly estimates the pose of the first-person camera and the 3D trajectories of the hands. That gives models geometric information they can learn from.</p>
+<p>NVIDIA’s <a href="https://research.nvidia.com/labs/gear/flora/">Flora</a> brought automated annotation to industrial scale. A cluster of 512 GB300 GPUs could label 200,000 hours of video a day, segmenting actions by timestamp, scoring progress and flagging failures. For a while, it looked as though teaching robots general dexterity from video would just take time and enough compute.</p>
+<h3>What video leaves out</h3>
+<p>The harder the task, the clearer the limits of learning from video and text alone became.</p>
+<p>The first obstacle is the <strong>gap between kinematics and dynamics</strong>. Video shows pixels changing. From those changes we can reconstruct trajectories. But a camera gives us no direct measurement of how hard a finger is pressing or how much friction there is at the contact. It can also miss the onset of microslip at a fingertip.</p>
+<p>On a simple tabletop pick-and-place task with a two-finger gripper, finger positions may tell us enough. With a little reinforcement learning (RL), a controller can learn to command a gripper position slightly beyond the point of contact. This small position overshoot helps it hold on.</p>
+<p>Now try to loosen a stubborn cap, turn a tool in the palm or control how a soft object deforms with a hand that has more than 20 degrees of freedom. In contact-rich manipulation, vision alone quickly runs out of answers.</p>
+<figure>
+  <img src="assets/dexterous-hands-are-the-new-gpus/03-gas-and-mode-vla.png" alt="What happens when a policy learns from copied joint positions or loses access to joint torque readings? Two separate experiments from Genesis AI, GAS and Tutian Tang et al., MoDE-VLA." width="2240" height="2806" loading="lazy">
+  <figcaption>What happens when a policy learns from copied joint positions or loses access to joint torque readings? Two separate experiments from <a href="https://arxiv.org/html/2612.17334v1"><em>Genesis AI, GAS</em></a><em> and </em><a href="https://arxiv.org/html/2603.08122v1"><em>Tutian Tang et al., MoDE-VLA</em></a>.</figcaption>
+</figure>
+<p>Genesis AI’s <strong>Generative Action Synthesis (GAS)</strong> gives a vivid example. Copy the joint angles from a demonstration and the robot’s fingers can reach the rim of a mug, yet fail to lift it.</p>
+<p>The <strong>MoDE-VLA</strong> team put a number on the value of force feedback. They removed the torque readings from all 14 joints across the two arms while keeping fingertip touch. Success rates fell on every task. Across four tasks, the reported average dropped from 34% to 23%, a loss of <strong>11 percentage points</strong>.</p>
+<p>The second obstacle is <strong>occlusion</strong>. A five-fingered hand hides much more from the camera than a two-finger gripper does. As the hand rolls an object, closes around it or fits a small part into a socket, fingers disappear behind one another, the back of the hand blocks the view and the object itself hides the fingertips. The point of contact we most need to see is often the first thing to disappear.</p>
+<p>Once the camera loses sight of the fingertips or the object, a vision-only system has to guess at their 3D poses. The policy can lose control just when it needs to apply force most precisely.</p>
+<figure>
+  <img src="assets/dexterous-hands-are-the-new-gpus/04-occlusion.png" alt="Fingers hidden by the hand itself and by the object it holds. Source: J.D. Peiffer et al., Fiber Optic Sensing Glove for High Performance Dexterous Manipulation Capture." width="2240" height="2220" loading="lazy">
+  <figcaption>Fingers hidden by the hand itself and by the object it holds. Source: <a href="https://jdpeiffer.com/FiberOpticHandTracking/"><em>J.D. Peiffer et al., Fiber Optic Sensing Glove for High Performance Dexterous Manipulation Capture</em></a>.</figcaption>
+</figure>
+<p>Both problems come to a head when we try to turn what we see into commands for a real robot. A model can understand a scene and predict the next few frames while still having little idea what to tell each finger to do. Even EgoScale, with its remarkably clean scaling curve, relied on motion capture gloves and real robot data to bridge the differences between human and robotic hands.</p>
+<p>By the second quarter, we were coming to terms with a simple fact. No amount of video alone could teach a robot hand how hard to squeeze.</p>
+<h2 id="section-2">2. The race for high-quality action data</h2>
+<h3>Gloves, exoskeletons and the rush into tactile sensing</h3>
+<p>If a camera can’t see how much force a hand is applying, why not put the sensors on the hand?</p>
+<p><a href="https://www.wuji.tech/en/glove">WUJI Glove</a> and <a href="https://www.manus-meta.com/robotics">MANUS</a> data gloves sold out even at several thousand dollars a pair (tens of thousands of yuan). Handheld and wearable systems such as <a href="https://dex-umi.github.io/">DexUMI</a> caught on too. Investors poured money into startups making tactile sensors and data collection devices, and valuations rose with demand.</p>
+<figure>
+  <img src="assets/dexterous-hands-are-the-new-gpus/05-wearable-devices.png" alt="Data gloves and a wearable hand exoskeleton. From left to right, WUJI Tech, MANUS and GenRobot AI." width="1656" height="806" loading="lazy">
+  <figcaption>Data gloves and a wearable hand exoskeleton. From left to right, <a href="https://www.wuji.tech/en/glove"><em>WUJI Tech</em></a><em>, </em><a href="https://www.manus-meta.com/robotics"><em>MANUS</em></a><em> and </em><a href="https://www.genrobot.com/products/dex2"><em>GenRobot AI</em></a>.</figcaption>
+</figure>
+<p>The logic was sound. With encoders on an exoskeleton and sensor arrays at the fingertips, we could record joint angles, map the distribution of contact forces and detect minute slips, even when a camera had no view of the contact.</p>
+<p>At scale, the engineering problems soon surfaced. A thick glove dulls the sense of touch. A slippery one changes how you grip. Add the weight of the equipment and the restrictions an exoskeleton puts on individual joints, and the person collecting the data starts to move differently.</p>
+<p>Precision tactile sensors drift out of calibration and wear out. Keeping the hardware in working order became as much of a job as developing the algorithms.</p>
+<p>There was a deeper problem. A wearable records the pose of a human hand and the tactile signals at its surface. What the model needs is a label for the action the robot should take. <strong>Kinematic retargeting</strong> can map a human pose onto a robotic hand. It can’t guarantee that the same contacts will produce the same forces. That distinction matters enormously for contact-rich <strong>in-hand manipulation</strong>, when the fingers have to keep an object under control even as they move it around in the palm.</p>
+<h3>What a wristband can tell us</h3>
+<p>Researchers wanted the freedom of a bare hand and a signal that wouldn’t disappear when a finger slipped out of view. In 2026, many pinned their hopes on wristbands that measure muscle activity using surface electromyography (sEMG). Interest soon extended to force myography (FMG) and ultrasound.</p>
+<p><a href="https://www.cyzone.cn/article/834173.html">OriginFlow</a>, an early advocate for a return to sEMG, raised more than RMB 500 million (roughly $70 million) in five months. <a href="https://synapxdynamics.ai/en/news/10">SynapX</a> followed, raising nearly RMB 1 billion (roughly $140 million) in three months.</p>
+<p><strong>Three ways to read hand activity from the forearm</strong></p>
+<div class="reading__table"><table><thead><tr><th>Method</th><th>Surface electromyography (sEMG)</th><th>Force myography (FMG)</th><th>B-mode wrist ultrasound</th></tr></thead><tbody><tr><td>What it measures</td><td>Electrical activity in muscles</td><td>Pressure between the forearm and the band</td><td>Movement and deformation of tendons and muscles</td></tr><tr><td>How it works</td><td>Skin electrodes pick up voltage differences as muscle fibers activate.</td><td>Contracting muscles change the shape of the forearm. Sensors inside the band record local pressure changes.</td><td>A probe emits sound pulses. Echo travel time gives depth, and echo strength determines image brightness.</td></tr><tr><td>Signal</td><td>Multichannel voltage waveforms</td><td>A pressure map that changes over time</td><td>A sequence of 2D grayscale cross sections</td></tr><tr><td>What it can decode</td><td>Small gestures such as a thumb tap or a two-finger pinch</td><td>Grasp type and changes in grip force</td><td>Continuous motion across 22 degrees of freedom of the fingers and palm</td></tr><tr><td>What affects the reading</td><td>Sweat alters skin conductivity. Electrodes can shift over different muscles.</td><td>Tightness changes baseline pressure. Band position affects the pressure distribution.</td><td>Probe movement changes the imaging plane. Poor skin contact weakens echoes.</td></tr></tbody></table></div>
+<p>You can tighten your grip on a glass without visibly changing the position of your fingers. None of these bands directly measures the force between your fingertips and the glass.</p>
+<figure>
+  <img src="assets/dexterous-hands-are-the-new-gpus/06-forearm-sensing.png" alt="Three ways to read hand activity from the forearm" width="2240" height="2390" loading="lazy">
+  <figcaption><em>Sources: </em><a href="https://www.nature.com/articles/s41928-026-01594-4"><em>Lu et al., Nature Electronics</em></a><em>, </em><a href="https://www.nature.com/articles/s41586-025-09255-w"><em>Kaifosh et al., Nature</em></a><em>, </em><a href="https://www.mdpi.com/1424-8220/19/20/4557"><em>Xiao and Menon, Sensors</em></a><em> and </em><a href="https://pubmed.ncbi.nlm.nih.gov/25386135/"><em>Ravindra and Castellini, Frontiers in Neurorobotics</em></a><em>.</em></figcaption>
+</figure>
+<p>The appeal is easy to see. Your fingers stay bare, so you can feel the object as you normally would. The band keeps working even when the hand is completely hidden.</p>
+<p>The electrical activity and deformation of forearm muscles carry information about how you intend to move your fingers, how hard you’re trying to squeeze and how stiffly you’re holding your hand. In principle, one device could help with both occlusion and the gap between motion and force.</p>
+<figure>
+  <img src="assets/dexterous-hands-are-the-new-gpus/07-egomyo.png" alt="In two examples from Guanglong Sun et al., EgoMyo, first-person video and wrist sEMG make up for each other’s blind spots." width="2240" height="1948" loading="lazy">
+  <figcaption>In two examples from <a href="https://arxiv.org/abs/2611.34224"><em>Guanglong Sun et al., EgoMyo</em></a>, first-person video and wrist sEMG make up for each other’s blind spots.</figcaption>
+</figure>
+<p>By year-end, though, getting a dependable signal was still hard work. Muscle anatomy varies from person to person. A slight change in the fit of the band can alter the reading. People sweat over the course of a shift, and signals drift. These devices still need extensive calibration for each wearer. We’re some way from handing out wristbands and having everyone start collecting useful data straight away.</p>
+<h3>How dexterous hands became the new GPUs</h3>
+<p>While all this was going on, other teams pursued the most straightforward and capital-intensive option available. They put more and more real robot hands to work.</p>
+<p>In May, Genesis AI stunned the field with its <a href="https://www.genesis.ai/news/press-release-gene-265">GENE-26.5 demonstrations</a>. At moments the dexterity looked almost human. Over four minutes and more than 20 subtasks in a real kitchen, the robot cracked an egg with one hand, then used both hands to turn and slice a tomato.</p>
+<p>In a lab, the robot screwed a one-centimeter cap onto a tube with millimeter precision. It then shifted the pipette in its hand so it could hang it back on the rack.</p>
+<p>It solved a Rubik’s Cube in midair with both hands and no special fixture. It held four oddly shaped objects in one hand at once, each with a different grip. It even bundled and taped a flexible wiring harness, one of the hardest tasks to automate in automotive assembly.</p>
+<figure>
+  <video controls playsinline preload="metadata" width="1920" height="1080"><source src="assets/dexterous-hands-are-the-new-gpus/08-gene-26-5.mp4" type="video/mp4"></video>
+  <figcaption><a href="https://www.genesis.ai/news/press-release-gene-265"><em>Genesis AI, GENE-26.5</em></a><em>. Highlights from the real-world demonstrations, 50 seconds.</em></figcaption>
+</figure>
+<p>While everyone was marveling at how deftly the fingers worked together over such long sequences, we were learning what it had taken to collect the data.</p>
+<p><a href="https://x.com/worldengine_ai/status/2052923830226837509">WorldEngine</a> worked closely with Genesis AI. The hand in the demonstrations was the <a href="https://www.humanoidsdaily.com/news/wuji-tech-confirmed-as-hardware-partner-for-genesis-ai-s-human-level-dexterity-breakthrough">Genesis Hand 1.0</a>, which WUJI helped manufacture.</p>
+<p>By industry accounts, hundreds of WUJI hands helped generate the vast quantities of interaction data behind the work. A key advantage was how closely the hands’ behavior in simulation matched their behavior on real hardware.</p>
+<p>We understand that WorldEngine went on to secure substantial financing and large follow-on orders. Leading foundation model developers and robotics teams soon began investing in fleets of their own to collect real-world data.</p>
+<p>Commercial dexterous hands had only just become widely available. Almost overnight, a piece of equipment you might have found on a lab bench became a scarce resource for producing high-quality data. <strong>The rush to buy hands looked remarkably like the rush to buy GPUs.</strong></p>
+<p>Even the questions buyers asked began to sound like those of a data center procuring accelerators. A DoF count and an impressive lab demo would only get you so far. How many units can you ship? How many hours can each hand run reliably? Will the thousandth hand behave like the first?</p>
+<h3>The first outlines of System 0</h3>
+<p>Meanwhile, a few controls researchers were coming at the problem from a different angle. Asking a human operator to control more than 20 joints in real time was punishing. Copying the operator’s finger positions left too much of the physics to chance. Could a fast closed-loop controller act as a kind of cerebellum, taking care of contact dynamics on its own?</p>
+<p>Two projects that summer showed how far the idea could go.</p>
+<p><a href="https://bigai-dex.github.io/blog/teledexter/"><strong>TeleDexter</strong></a>, from the Beijing Institute for General Artificial Intelligence (BIGAI), tracks the hand and the object together. The operator specifies where the fingertips should be and how the object should be positioned and oriented at the same instant. A controller trained with RL in simulation works out when to make contact, when to roll the object and when to shift the grip.</p>
+<p>With TeleDexter, operators averaged <strong>75.2% success across seven teleoperation tasks</strong> involving multistep tool use and in-hand reorientation. The team then trained autonomous policies using just 50 real robot demonstrations per task.</p>
+<figure>
+  <img src="assets/dexterous-hands-are-the-new-gpus/09-teledexter.png" alt="TeleDexter learns to track fingertip positions and object pose together. Source: BIGAI, TeleDexter." width="1598" height="708" loading="lazy">
+  <figcaption>TeleDexter learns to track fingertip positions and object pose together. Source: <a href="https://bigai-dex.github.io/blog/teledexter/"><em>BIGAI, TeleDexter</em></a>.</figcaption>
+</figure>
+<p><a href="https://arxiv.org/abs/2607.00033"><strong>CHORD</strong></a>, from NVIDIA and collaborators, asked a different question. What forces and torques could the human hand exert on the object, and could the robot produce the same effect? A <strong>contact wrench</strong> describes the three components of force and three components of torque at a contact. CHORD uses this information, along with the friction cones that constrain the forces at each contact, to give the policy a dense reward signal.</p>
+<p>The team built a simulation benchmark of 4,739 two-handed manipulation tasks. CHORD averaged 82.12% success on the 1,831 tasks evaluated. The researchers also demonstrated transfer to real robots in separate experiments.</p>
+<p>The motivation behind both projects was practical. Whether the demonstration came from a glove, an exoskeleton or a device like DexUMI, copying human joint motion alone couldn’t reproduce the physics of manipulating an object in the hand.</p>
+<p>A real-to-sim-to-real (Real2Sim2Real) approach gave people a way to specify a more abstract goal for the hand and object. The controller could work out the contacts under physical constraints, generating robot action labels suitable for training other policies.</p>
+<p>A few months later, a second implication would become clear. <strong>A controller that makes it easier for a person to teach a robot also makes it easier for a general-purpose model to tell the robot what to do.</strong></p>
+<h2 id="section-3">3. Astra arrives, and “zero-shot” gets a closer look</h2>
+<h3>Three roles for a general-purpose model</h3>
+<p>In September, <a href="https://openai.com/index/gpt-6-astra/">GPT-6 Astra</a> arrived.</p>
+<p>For the first time, we felt we were seeing a general-purpose model that could hold its own in the physical world. Astra could reason in three dimensions, infer physical properties from what it observed (a problem known as inverse physics) and revise its actions over successive rounds of feedback.</p>
+<figure>
+  <video controls playsinline preload="metadata" width="1920" height="1080"><source src="assets/dexterous-hands-are-the-new-gpus/10-robocurve.mp4" type="video/mp4"></video>
+  <figcaption>GPT-6 Astra directs a robot arm to pick up a red block and drop it into a bowl. Source: <a href="https://openai.robocurve.org/gpt-6-astra/"><em>Robocurve</em></a>, 14 seconds.</figcaption>
+</figure>
+<p>We saw three increasingly ambitious roles for a model like Astra.</p>
+<p><strong>Three roles for GPT-6 Astra in dexterous manipulation</strong></p>
+<figure>
+  <img src="assets/dexterous-hands-are-the-new-gpus/11-astra-roles.png" alt="Three roles for GPT-6 Astra in dexterous manipulation" width="2240" height="1328" loading="lazy">
+</figure>
+<div class="reading__table"><table><thead><tr><th>Level</th><th>Role</th><th>What the model can do</th></tr></thead><tbody><tr><td>1</td><td>Robot operator</td><td>Generate actions directly or call the robot’s low-level software development kit (SDK) to coordinate two arms and move the camera to seek a better view, without a task-specific policy.</td></tr><tr><td>2</td><td>Robot supervisor</td><td>Monitor execution in real time, recognize and correct physical errors, and combine existing control policies as the task unfolds.</td></tr><tr><td>3</td><td>Robotics researcher</td><td>Reconstruct a scene in simulation, infer physical parameters, write reward functions, train RL policies and investigate failures.</td></tr></tbody></table></div>
+<p>The first two roles made for compelling demonstrations. Given access to a robot’s control SDK, Astra could coordinate both arms, change its viewpoint to find an object and recover when something went wrong. Give it a library of skills and it could watch the work like an experienced supervisor, changing the sequence and correcting mistakes as it went.</p>
+<p>It was the third role, <strong>robotics researcher</strong>, that really unsettled the industry.</p>
+<p>In October, researchers at Columbia University and World Labs tried handing the whole process of developing a robot policy to an agent. In their <a href="https://agentic-real2sim2real.github.io/">Agentic Real2Sim2Real</a> framework, a person provided a single real-world demonstration per task.</p>
+<p>The researchers specified the workflow and the criteria for judging success. Within those bounds, an Astra-powered agent reconstructed the scene in simulation, generated demonstrations and trained a policy by imitation learning.</p>
+<p>The policies, trained entirely on simulated data, succeeded on real hardware in <strong>88% of trials hanging a mug, 80% nesting cups and 76% routing a cable</strong>. By the time the robot ran the policies, Astra was out of the control loop.</p>
+<p>In another experiment, the team asked the robot to wipe a phrase off a whiteboard. It read “Sim2Real Gap.”</p>
+<p>In 25 real-world trials, the robot managed to erase the gap 13 times.</p>
+<figure>
+  <img src="assets/dexterous-hands-are-the-new-gpus/12-whiteboard.gif" alt="Whiteboard wiping at 6× speed. The divider separates the simulation replay from the run on the real robot. Source: Columbia University and World Labs, Agentic Real2Sim2Real." width="576" height="324" loading="lazy">
+  <figcaption>Whiteboard wiping at 6× speed. The divider separates the simulation replay from the run on the real robot. Source: <a href="https://agentic-real2sim2real.github.io/"><em>Columbia University and World Labs, Agentic Real2Sim2Real</em></a>.</figcaption>
+</figure>
+<h3>Zero-shot with respect to what?</h3>
+<p>As the Astra demos poured in, researchers began to debate what they were seeing. Had general-purpose models already achieved zero-shot robotic manipulation? A model could work its way through an astonishingly complex sequence of tasks, then be stumped by a simple turn of an object in the palm.</p>
+<p>To make sense of that discrepancy, it helps to ask what, exactly, is new to the robot.</p>
+<p><strong>Five ways a robot may have to generalize</strong></p>
+<figure>
+  <img src="assets/dexterous-hands-are-the-new-gpus/13-zero-shot-generalization.png" alt="Five ways a robot may have to generalize" width="2240" height="1834" loading="lazy">
+</figure>
+<div class="reading__table"><table><thead><tr><th>What’s new</th><th>Example</th><th>What it takes</th></tr></thead><tbody><tr><td>Environment</td><td>A different room, lighting setup or tabletop background</td><td>Visual and spatial generalization</td></tr><tr><td>Combination of tasks</td><td>Use what it learned wiping a knife to wipe a spoon, or rearrange the steps in a routine</td><td>Skill reuse and composition</td></tr><tr><td>Object</td><td>A bottle or tool the robot has never seen</td><td>Adaptation to unfamiliar geometry and contact points</td></tr><tr><td>Contact skill</td><td>Encounter a child-resistant cap that has to be pushed down before it will turn</td><td>Exploring unfamiliar contacts and learning from physical interaction</td></tr><tr><td>Robot embodiment</td><td>Switch to a hand with entirely different kinematics and transmission mechanisms</td><td>Transferring control to new hardware and adapting to its dynamics</td></tr></tbody></table></div>
+<p><strong>A bottle you’ve never seen, a procedure you’ve never followed and a kind of contact you’ve never made are three very different tests.</strong></p>
+<p>A system can be extraordinarily good at the first two and still depend heavily on physical skills it already has. As general-purpose models got better at recognizing scenes and recombining familiar skills this year, the remaining difficulties came into sharper focus. Can the hand adapt its grip to a new object? Can it discover a new way to make contact? Can it do either of those things on a hand with different dynamics?</p>
+<h3>The case for a System 2–System 0 architecture</h3>
+<p>By year-end, a consensus was emerging. An architecture that separates reasoning from physical interaction gives us more room to advance than a single end-to-end model responsible for everything from interpreting an instruction to setting individual joint torques. In a <strong>System 2–System 0 (S2–S0) architecture</strong>, the division of labor is clear.</p>
+<ul><li><strong>System 2 handles reasoning.</strong> A frontier general-purpose model interprets the scene, interacts with people and plans over long time horizons.</li><li><strong>System 0 handles physical interaction.</strong> A controller integrates multiple streams of sensory data at high frequency, keeping contact between the hand and object predictable and responding to changes as quickly as a reflex.</li></ul>
+<p>This was the thinking behind our investment in <a href="https://x.com/ManuPraxRobo/status/2122567192994836693"><strong>ManuPrax Robotics</strong></a>, founded by core members of the TeleDexter team. They set out to build a controller that could generalize across objects. This year they released <strong>ARC-0 Preview</strong> and a System 2–System 0 dexterous manipulation system built around it.</p>
+<p>The two systems communicate through <strong>the desired trajectory of the object</strong>. The general-purpose model works out what the person wants, interprets the scene and plans how the object should move.</p>
+<p>ARC-0 takes human hand-object interactions as a reference. Through large-scale reinforcement learning, it learns to coordinate the fingers, adjust contacts and apply just enough force, all within the constraints of the robot’s own kinematics and dynamics.</p>
+<figure>
+  <video controls playsinline preload="metadata" width="1920" height="1080"><source src="assets/dexterous-hands-are-the-new-gpus/14-arc-0.mp4" type="video/mp4"></video>
+  <figcaption><a href="https://x.com/ManuPraxRobo/status/2122567192994836693"><em>ManuPrax Robotics, ARC-0</em></a><em> changing a light bulb on real hardware. Shown at 2× speed, 29 seconds.</em></figcaption>
+</figure>
+<p>Now all the pieces were in place.</p>
+<h2 id="section-4">4. How robot-use agents are reshaping the robotics value chain</h2>
+<h3>Google saw it early. Why did it take so long to catch on?</h3>
+<p>That brings us back to the robot-use agent.</p>
+<p>The idea has been around longer than the name. In 2025, while much of the industry was betting that one end-to-end VLA could do it all, Google DeepMind was already putting a version of this approach into practice with Gemini Robotics-ER and Gemini Robotics.</p>
+<p>From <a href="https://deepmind.google/blog/gemini-robotics-15-brings-ai-agents-into-the-physical-world/">Gemini Robotics-ER 1.5</a> through this year’s <a href="https://deepmind.google/blog/gemini-robotics-er-1-6/">Gemini Robotics-ER 1.6</a> and <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-robotics-er-2/">Gemini </a><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-robotics-er-2/"><del>Robotics ER</del></a><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-robotics-er-2/"> </a><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-robotics-er-2/">Robotics-ER</a><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-robotics-er-2/"> 2</a>, Google gave the general-purpose model a consistent role. It interprets the space around the robot, judges how far the task has progressed and calls the right tools.</p>
+<p>The model coordinates long sequences of actions through code, APIs and lower-level action models. The controllers take care of the rapid adjustments to motor torque.</p>
+<p>For a long time, the underlying models weren’t good enough to generate the excitement we’re seeing today.</p>
+<figure>
+  <img src="assets/dexterous-hands-are-the-new-gpus/15-gemini-robotics.png" alt="How Gemini Robotics-ER 1.5 and Gemini Robotics 1.5 divide reasoning and execution. Source: Google DeepMind." width="2380" height="1410" loading="lazy">
+  <figcaption>How Gemini Robotics-ER 1.5 and Gemini Robotics 1.5 divide reasoning and execution. Source: <a href="https://deepmind.google/blog/gemini-robotics-15-brings-ai-agents-into-the-physical-world/"><em>Google DeepMind</em></a>.</figcaption>
+</figure>
+<p>What changed in the second half of 2026 was the quality of general-purpose models. Multimodal reasoning models and coding agents had become good enough to plan many steps ahead, write code, see the results and correct their own mistakes. The move from a <strong>computer-use agent (CUA)</strong> to a <strong>robot-use agent (RUA)</strong> began to feel natural.</p>
+<p><a href="https://arxiv.org/abs/2610.02459">OpenRUA</a> caused a stir in October partly because of how little the researchers had to give the agent. They put an off-the-shelf coding agent in a bare-bones workspace with terminal access to the robot’s native ROS 2 (Robot Operating System 2) interface, documentation and a few basic tools. The agent could write its own control programs, inspect sensor feedback and recover from mistakes on tasks it had never been trained to perform.</p>
+<p>Where reliable skills and closed-loop controllers already exist, an agent can also call on them directly.</p>
+<figure>
+  <img src="assets/dexterous-hands-are-the-new-gpus/16-openrua.png" alt="A coding agent reads observations and controls a real or simulated robot through ROS 2. Source: Zhaoyang Chu et al., OpenRUA." width="2983" height="1340" loading="lazy">
+  <figcaption>A coding agent reads observations and controls a real or simulated robot through ROS 2. Source: <a href="https://openrua.sh/blog/introducing-openrua"><em>Zhaoyang Chu et al., OpenRUA</em></a>.</figcaption>
+</figure>
+<p>On December 18, Google paired <a href="https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/">Gemini Helium with the robotics plugins for Google Antigravity</a>. A coding agent could check a grasp against live camera images, turn a successful run into a standalone control script and train policies with RL in MuJoCo, all in the same workspace.</p>
+<p>On one live control task, Google reported that runs were <strong>up to 55% faster and used up to 58% fewer tokens</strong> than runs with Gemini Hydrogen and the previous plugins. This time, both the model and the tools were ready.</p>
+<h3>A robot is a little harder to operate than a computer</h3>
+<p>A foundation model can outperform people on some tests of reasoning, coding and computer use. It can even control a simple two-finger gripper. Getting it to respond reflexively through a dexterous hand with more than 20 degrees of freedom remains extraordinarily hard.</p>
+<p>What can the model sense, and how fast can it respond? When a tool starts to slip, the hand needs proprioception, force readings from several fingers and dense tactile feedback. A closed-loop controller may need to update hundreds or even thousands of times a second.</p>
+<p>The strengths of a general-purpose model lie in understanding instructions, reasoning about space and planning over long horizons. Asking it to adjust individual joints every millisecond makes little engineering sense.</p>
+<p>For dexterous manipulation, a robot-use agent therefore needs a capable System 0 to manage contact at high frequency. It also needs an interface that lets the reasoning model tell System 0 what it wants. Several distinct approaches emerged this year.</p>
+<ul><li><a href="https://simtoolreal.github.io/index.html"><strong>SimToolReal</strong></a> treats grasping, adjusting a tool in the hand and using it as a single problem of tracking the tool’s six-dimensional pose (its position and orientation). The planner specifies how the tool should move. A policy trained with RL in simulation works out how to coordinate the five fingers.</li><li><a href="https://jingliangli.com/DaP/"><strong>DaP (Dataset as Policy)</strong></a> breaks demonstrations from a dataset such as SharpaDex, which includes fingertip tactile readings, into short segments of contact. A coding agent retrieves the segments it needs, adapts them using vision and touch, then combines them. Successful trajectories can go back into the dataset.</li><li><a href="https://arxiv.org/abs/2611.38281"><strong>Dex-S0</strong></a> starts with a rough trajectory and a skill token from a foundation model. The controller uses depth images from the wrist and feedback on joint positions to refine the motion of individual fingers in real time.</li><li><a href="https://x.com/ManuPraxRobo/status/2122567192994836693"><strong>ARC-0</strong></a> takes the object’s intended trajectory as its input. ManuPrax describes it as the first publicly demonstrated general-purpose System 0 foundation model for dexterous manipulation. It aims to generalize across types of actions and objects without relying on a tactile feedback loop.</li></ul>
+<figure>
+  <img src="assets/dexterous-hands-are-the-new-gpus/17-dex-s0.png" alt="How Dex-S0 refines a coarse command and how that affects real-world performance. Source: Anas Houssaini et al., Dex-S0, Figures 2 and 8." width="2240" height="1958" loading="lazy">
+  <figcaption>How Dex-S0 refines a coarse command and how that affects real-world performance. Source: <a href="https://arxiv.org/pdf/2611.38281"><em>Anas Houssaini et al., Dex-S0, Figures 2 and 8</em></a>.</figcaption>
+</figure>
+<p>The most revealing result in the Dex-S0 experiments may be the one where <strong>nothing improved</strong>. Asked to pick up a pen, GPT-6 Astra succeeded in four of five trials, or 80%, with or without System 0.</p>
+<p>Now ask it to spray olive oil or use tongs to move a piece of mozzarella. Picking up the tool gets you only halfway there. Your fingers have to land where they can still press the nozzle or squeeze the tongs. As you do that, you have to keep the tool from slipping. On both tasks, success went from zero out of five trials to four out of five with Dex-S0.</p>
+<p>As the reasoning model grows more capable, the value of a System 0 that can carry out its plans rises with it.</p>
+<h3>What Skydive changed about cost and speed</h3>
+<p>Even once the architecture made sense, two objections dogged the commercial case for RUAs. They cost too much and they were too slow. If every decision meant waiting for a cloud model to reason its way through a long chain of steps, the compute bill could sink the business and the robot would feel painfully sluggish.</p>
+<p>In December, OpenAI’s <a href="https://openai.com/index/meet-skydive/">Skydive</a> changed our view of both constraints in computer use. The team rebuilt its inference stack to process live audio and a continuous video stream of the desktop. OpenAI reported that Skydive could respond to a change on screen more than ten times as fast as its earlier computer-use system.</p>
+<p>Skydive can start acting before you finish speaking. At that pace, even the speed of a person’s hands on a mouse and keyboard starts to look like a constraint.</p>
+<p>The economics were just as striking. At launch, OpenAI estimated that a user on the <a href="https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers">$500 monthly Pro plan</a> could run Skydive for <strong>25 hours a week</strong> at the default speed, assuming the entire shared usage allowance went to Skydive. At full utilization that works out to <strong>less than $5 an hour</strong>, roughly RMB 30.</p>
+<p>Skydive’s hourly rate is already below the roughly (RMB 50) an hour a worker in China might earn，even before you factor in insurance, office space and equipment depreciation. And this is just the beginning.</p>
+<h3>How RUAs reshuffle the value chain</h3>
+<p>We expect to see the pressure first at independent companies building <strong>System 1</strong> models, particularly VLAs and WAMs. Over the past two years, these companies have attracted more of the industry’s capital and talent than any other group.</p>
+<p>System 2 is pushing down—able to reason about a 3D scene, generate spatial trajectories, write control programs and even train policies on its own. System 0 is reaching up to accept increasingly abstract motion goals. Together, they are squeezing the middle layer that once justified a standalone System 1.</p>
+<p>With the return to a layered architecture, embodied AI and general-purpose AI are finally coming together. We expect the next generation of robots to act with much greater autonomy, handle unfamiliar situations in the open world and use what they learn from their own attempts to improve.</p>
+<p>As investors, we’ll be setting a higher bar for independent robotics model companies. Each time a new foundation model comes out, we find ourselves asking the same question. How much of a competitive advantage does a company still have in the data it paid so dearly to collect and the model it trained on that data?</p>
+<p>It’s time to choose. Take on one of the problems that has to be solved to reach general intelligence. Or go deep enough into a particular industry to acquire proprietary data and develop ways to optimize performance that are specific to that work.</p>
+<p>Two other assets could become more valuable with every advance in general intelligence. One is standardized hardware that lets us deploy it in the physical world at scale. The other is a set of physical skills that many different models can call on again and again.</p>
+<p>That’s why we followed our investment in WUJI with an investment in ManuPrax.</p>
+<p><strong>We backed WUJI so researchers around the world could build up a shared body of experience using the same pair of hands. We backed ManuPrax so that more and more models and agents could draw on that hard-won experience.</strong></p>
+<p>The faster general intelligence advances, the more valuable it becomes to put it to work in the physical world reliably and at low cost.</p>
+<h2 id="section-5">5. Three hurdles for 2027</h2>
+<p>The pace of foundation model releases shows little sign of slowing. <a href="https://openai.com/index/introducing-gpt-live-1-2/">GPT-Live-1.2</a>, <a href="https://deploymentsafety.openai.com/gpt-ada">GPT-Ada</a> and <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Claude Opus 5.6</a> have come in quick succession.</p>
+<p>For all the excitement about auto-research, the question we need to answer next year is a plain one. <strong>Can robots that keep improving on their own also keep working in the real world, reliably and at a commercially viable cost?</strong></p>
+<p>Looking ahead from the end of 2026, we see at least three hurdles. Each is an opportunity for a startup.</p>
+<h3>A more capable System 0</h3>
+<p>Skydive has shown how fluid it can feel to have an agent operate a computer. For a robot to respond with the same immediacy, much of the burden falls on System 0.</p>
+<p>Today’s closed-loop controllers can already handle some of the dynamics of contact between a hand and an object. We still need much higher control bandwidth, the ability to transfer those skills across a wider range of objects and well-defined interfaces that let other systems reuse individual skills.</p>
+<h3>Touch that holds up in industry</h3>
+<p>This year brought a wealth of research on touch, from the <a href="https://arxiv.org/abs/2602.10093">UniVTAC</a> simulation platform and <a href="https://arxiv.org/abs/2606.17055">T-Rex</a> to <a href="https://arxiv.org/abs/2611.12806">LingBot-Touch</a>. Investors flocked to tactile sensor companies.</p>
+<p>A sensor on a working hand has to withstand wear, hold its calibration and cost little to maintain.</p>
+<p>We also need a way to represent touch that works across different sensors, much as <a href="https://github.com/facebookresearch/dinov2">DINOv2</a> gives us a common representation for vision. Getting there will take advances in materials and manufacturing, as well as close collaboration among sensor makers, robot builders and the people developing the algorithms.</p>
+<h3>Hands we can deploy at scale</h3>
+<p>That brings us back to the hardware question we started with. This year WUJI, Sharpa and others cleared the first hurdle. They made high-DoF hands available in quantities that let researchers test algorithms and collect data at scale with far less difficulty. We finally had <strong>lab-ready hands</strong>.</p>
+<p>Scaling up deployment in 2027 will take a great deal of unglamorous engineering. Can a hand stand up to repeated impacts? How long will it last? What will it cost to keep it running? Can a factory assemble thousands of hands to the same standard? The answers will determine when a lab-ready hand becomes <strong>deployment-ready</strong>.</p>
+<p><strong>In 2026, we finally brought general intelligence into the physical world.</strong></p>
+<p><strong>In 2027, it’s time to hit full stride together.</strong></p>
+ <div class="reading__end"><a href="filming-founders-before-the-applause.html"><small>AGM remarks</small><span>Filming founders before the applause →</span></a><a class="article-back" href="philosophy.html#founding-letter">← Philosophy</a></div></div></div>
+ </article></main>
+<footer class="foot" id="contact" aria-labelledby="contact-label" tabindex="-1">
+  <div class="wrap foot__inner">
+    <div class="foot__invite">
+      <p class="eyebrow eyebrow--light" id="contact-label">Contact</p>
+      <h2 class="foot__title slogan">Building something the crowd doesn’t believe yet?</h2>
+      <p class="foot__sub">Send a short note: what you’re building, and why now.</p>
+      <a class="foot__mail" href="mailto:future@alphaist.vc">future@alphaist.vc</a>
+    </div>
+    <div class="foot__base">
+      <svg class="foot__mark" viewBox="0 0 600 874" aria-hidden="true"><use href="#mark"/></svg>
+      <ul class="foot__links">
+        <li><a href="https://www.linkedin.com/company/alphaist" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://x.com/Alphaist_VC" target="_blank" rel="noopener">X</a></li>
+        <li><a href="https://youtube.com/@alphaistpartners" target="_blank" rel="noopener">YouTube</a></li>
+      </ul>
+      <p class="foot__copy">© <span data-year>2026</span> Alphaist</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
